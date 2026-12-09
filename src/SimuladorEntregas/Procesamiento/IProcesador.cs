@@ -1,7 +1,3 @@
-// ==========================================
-//                  DANUEL
-// ==========================================
-
 using SimuladorEntregas.Modelo;
 
 namespace SimuladorEntregas.Procesamiento

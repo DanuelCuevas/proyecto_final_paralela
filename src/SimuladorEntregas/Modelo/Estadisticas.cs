@@ -1,7 +1,3 @@
-// ==========================================
-//                  DANUEL
-// ==========================================
-
 namespace SimuladorEntregas.Modelo
 {
     // promedio y porcentajes, se sacan al final con los totales
