@@ -1,7 +1,3 @@
-// ==========================================
-//                  DANUEL
-// ==========================================
-
 namespace SimuladorEntregas.Modelo
 {
     public static class Simulador

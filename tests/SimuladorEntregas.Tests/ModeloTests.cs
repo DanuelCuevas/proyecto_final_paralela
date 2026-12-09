@@ -1,7 +1,3 @@
-// ==========================================
-//                  DANUEL
-// ==========================================
-
 using SimuladorEntregas.Datos;
 using SimuladorEntregas.Modelo;
 
