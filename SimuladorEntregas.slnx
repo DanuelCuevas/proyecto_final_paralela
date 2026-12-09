@@ -2,4 +2,7 @@
   <Folder Name="/src/">
     <Project Path="src/SimuladorEntregas/SimuladorEntregas.csproj" />
   </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/SimuladorEntregas.Tests/SimuladorEntregas.Tests.csproj" />
+  </Folder>
 </Solution>
