@@ -1,7 +1,3 @@
-// ==========================================
-//                  JORGE
-// ==========================================
-
 namespace SimuladorEntregas.Medicion
 {
     public static class InfoEquipo

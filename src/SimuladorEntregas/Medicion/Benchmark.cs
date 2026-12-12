@@ -1,7 +1,3 @@
-// ==========================================
-//                  JORGE
-// ==========================================
-
 using System.Diagnostics;
 using SimuladorEntregas.Procesamiento;
 
