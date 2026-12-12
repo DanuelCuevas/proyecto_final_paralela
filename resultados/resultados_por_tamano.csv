@@ -1,0 +1,4 @@
+﻿Simulaciones;Promedio (min);Hasta 30 min (%);Mas de 45 min (%);Secuencial (ms);Paralelo (ms);Speedup;Paralelo con lock (ms);Validacion
+10000;31,19;47,46;0,69;0,202;0,385;0,52;0,636;Coinciden
+100000;31,25;46,61;0,64;1,874;5,669;0,33;7,823;Coinciden
+1000000;31,25;46,77;0,70;21,392;11,813;1,81;66,860;Coinciden
